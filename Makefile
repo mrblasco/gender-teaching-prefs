@@ -4,12 +4,20 @@ all: process montecarlo covid models plots heterogeneity robustness representati
 
 # ---- Manuscript ----
 PDF := output/manuscript/main.pdf
+DOCX := output/manuscript/main.docx
+
 draft: $(PDF)
 
 $(PDF) : manuscript/main.Rmd $(wildcard manuscript/sections/*)
 	@echo "🚀 Rendering $@..."
 	@mkdir -p "$(dir $@)"
 	@Rscript -e 'rmarkdown::render("$<", output_dir = "$(dir $@)", output_format = "bookdown::pdf_document2")'
+	@echo "Done"
+
+docx:  $(DOCX)
+$(DOCX): $(PDF)
+	@echo "🚀 Rendering $@..."
+	@Rscript -e 'rmarkdown::render("manuscript/main.Rmd", output_dir = "$(dir $@)", output_format = "bookdown::word_document2")'
 	@echo "Done"
 
 view:
