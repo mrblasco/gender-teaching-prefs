@@ -18,7 +18,7 @@ For simplicity, our analysis focused exclusively on English-language syllabi.^[
 ]
 This choice resulted in a total of 5.4 million syllabi (1990-2019) from approximately 4,000 higher education institutions across fifteen countries (Table \@ref(tab:SI-country)).
 
-The course level was inferred from course codes, following Biasi et al. @biasi2022education. For example, “Psychology 101” typically denotes an introductory course, whereas “Psychology 401” indicates a more advanced offering. Using this heuristic, we categorized syllabi into *three* levels: basic, advanced, graduate (see Section \@ref(course-level) for the details).^[
+The course level was inferred from course codes, following Biasi et al. @biasi2022education. For example, “Psychology 101” typically denotes an introductory course, whereas “Psychology 401” indicates a more advanced offering. Using this heuristic, we categorised syllabi into *three* levels: basic, advanced, graduate (see Section \@ref(course-level) for the details).^[
   According to @biasi2022education, this classification procedure is approximately 85% accurate for a sample of U.S. courses that could be matched to catalogues with verifiable information. Such validation result is not available for non-US courses that use a different coding system.
 ]
 
@@ -35,19 +35,19 @@ A detailed comparison with official statistics (SI, Section \@ref(representative
 
 ### Linking syllabi to bibliometric data
 
-About 2.9 million syllabi (53% of the total) list readings matched with bibliographic sources, providing additional metadata on authorship, journal of publication, and publication year. The gender of the authors listed in the readings was idenitifed automatically as for the instructors, resulting in 32% female and 56% male authors, with 12% of unknown gender.
+About 2.9 million syllabi (53% of the total) list readings matched with bibliographic sources, providing additional metadata on authorship, journal of publication, and publication year. The gender of the authors listed in the readings was identified automatically, as for the instructors, resulting in 32% female and 56% male authors, with 12% of unknown gender.
 
 Institutions were matched to a list of more than 22,000 entities from the Research Organisation Registry (ROR), providing further metadata on institutional characteristics, including country and enrollment figures. Overall, the institutions in our sample account for over 35 million enrolled students today and roughly 50% of the educational institutions listed in ROR, underscoring its broad coverage.
 
-To assess the scientific novelty of the readings assigned in each syllabus, we further linked the data to SciSciNet (v2) [@lin2023sciscinet], a large-scale database of scientific publications that includes pre-computed indicators of novelty, such as the atypicality measure introduced by Uzzi et al. [@uzzi2013atypical]. Matches were performed using article DOIs. Unfortunately, most syllabi include textbooks that do not have a DOI and a corresponding atypicality measure. Even so, the process resulted in a match  with 80% of all readings with at least an available DOI in the readings. These matched publications appear in roughly 400,000 syllabi, representing about 14% of the 2.9 million syllabi containing reading lists.
+To assess the scientific novelty of the readings assigned in each syllabus, we further linked the data to SciSciNet (v2) [@lin2023sciscinet], a large-scale database of scientific publications that includes pre-computed indicators of novelty, such as the atypicality measure introduced by Uzzi et al. [@uzzi2013atypical]. Matches were performed using article DOIs. Unfortunately, most syllabi include textbooks that do not have a DOI and a corresponding atypicality measure. Even so, the process matched 80% of readings with at least an available DOI in the readings. These matched publications appear in roughly 400,000 syllabi, representing about 14% of the 2.9 million syllabi containing reading lists.
 
-### Supplementary Covid-19 dataset
+### Supplementary COVID-19 dataset
 
-To examine changes associated with the Covid-19 lockdown period, we supplement this dataset with a second corpus consisting of 2.2 million syllabi of courses between 2019 and 2023 from 33 European countries (EU-27 plus Switzerland, Norway, Iceland, the United Kingdom, and Liechtenstein).
+To examine changes associated with the COVID-19 lockdown period, we supplement this dataset with a second corpus consisting of 2.2 million syllabi of courses between 2019 and 2023 from 33 European countries (EU-27 plus Switzerland, Norway, Iceland, the United Kingdom, and Liechtenstein).
 
 ## Outcome variables
 
-Building on prior research highlighting the value of exposing student to cutting-edge knowledge [@biasi2022education], the influence of interdisciplinary training on career outcomes [@han2023interdisciplinary], and evidence of gender disparities in academic recognition [@aksnes2011female; @chatterjee2021gender; @tekles2022same], we focus on a set of outcome variables designed to capture these dimensions of the assigned readings and course content. These variables allow us to examine how team configurations, including gender composition and team size, are associated with the interdisciplinarity of assigned readings and their key characteristics, such as publication age and the inclusion of female-authored works. The outcome variables are described in detail below; a concise summary is in Table \@ref(tab:outcomes).
+Building on prior research highlighting the value of exposing students to cutting-edge knowledge [@biasi2022education], the influence of interdisciplinary training on career outcomes [@han2023interdisciplinary], and evidence of gender disparities in academic recognition [@aksnes2011female; @chatterjee2021gender; @tekles2022same], we focus on a set of outcome variables designed to capture these dimensions of the assigned readings and course content. These variables let us examine how team configurations, including gender composition and team size, relate to the interdisciplinarity of assigned readings and key characteristics, such as publication age and the inclusion of female-authored works. The outcome variables are described in detail below; a concise summary is in Table \@ref(tab:outcomes).
 
 ```{r outcomes, echo = FALSE, warning = FALSE, message = FALSE}
 names <- c(
@@ -111,7 +111,7 @@ Third, to quantify the scientific novelty of the assigned readings, we use the m
   Note that this measure only captures the atypicality at the time of publication, hence, it may not entirely reflect the atypicality at the time of the course. This issue can be partly accounted for in the analysis by (1) aggregating over multiple readings and (2) controlling for the average publication year of the readings or alternatively by imposing a discount for articles published beyond a certain threshold from the course date (e.g., imposing a mean atypicality for readings five years or more older than the course year).
 ]
 
-Together, these three measures, recency of publications, the conventionality of readings, and the scientific atypicality of the readings, provide a multidimensional characterisation of curricular novelty. Importantly, these measures capture combinatorial novelty or reading recency, rather than pedagogical innovation or quality. They should therefore not be interpreted as direct evidence that a course is “better” or more innovative pedagogically.
+Together, these three measures,  readings' recency, conventionality, and their scientific atypicality, provide a multidimensional characterisation of curricular novelty. Importantly, these measures capture combinatorial novelty or reading recency, rather than pedagogical innovation or quality. They should therefore not be interpreted as direct evidence that a course is “better” or more innovative pedagogically.
 
 
 <!-- While more sophisticated methods to measure novelty are available [@uzzi2013atypical; @wang2017bias], we employ this more straightforward approach because pedagogical innovation tends to be incremental, and computationally intensive methods are impractical for large-scale datasets like ours. We anticipate that novelty will vary across fields (e.g., history courses may cite older texts more frequently than computer science courses). Still, within-field differences in novelty serve as a proxy for how close a course is to the current frontier of knowledge ("novelty"). -->

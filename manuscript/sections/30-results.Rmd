@@ -2,7 +2,7 @@
 
 ## Team formation
 
-We first examined trends in the gender composition of university courses between 2000 and 2019 (Figure \@ref(fig:trends)). In single-instructor courses, the share of female-only courses increased from approximately 30% to 45% between 2000 and 2019. Likewise the share of female two-instructor courses increased from 20% to 35% over the same period. This aligns with the increase in women holding academic positions worldwide.[^women-academia] The share of mixed-gender courses, however, remained relatively stable at 20%, despite the concomitant growing presence of women in academia.
+We first examined trends in the gender composition of university courses between 2000 and 2019 (Figure \@ref(fig:trends)). In single-instructor courses, the share of female-only courses increased from approximately 30% to 45% between 2000 and 2019. Likewise, the share of two-instructor courses with female instructors increased from 20% to 35% over the same period. This aligns with the increase in women holding academic positions worldwide.[^women-academia] However, the share of mixed-gender courses remained relatively stable at 20%, despite the concomitant growing presence of women in academia.
 
 [^women-academia]: In 2000, women comprised approximately 35% of the global academic staff. By 2022, this figure had risen to about 44%, according to data from the World Bank. The data are available at: https://data.worldbank.org/indicator/SE.TER.TCHR.FE.ZS
 
@@ -17,7 +17,7 @@ knitr::include_graphics(
 ```
 
 
-We next compared the observed team composition with a counterfactual in which instructors were randomly matched within institution, academic year, team size, and academic field, while preserving the observed number of teams in each stratum (Sec. \@ref(sec:methods)). This analysis reveals that mixed-gender courses are consistently *underrepresented* in the actual data compared to this gender-neutral matching process, while same-gender courses are consistently *over-represented* (Figure \@ref(fig:montecarlo)). Among two-instructor courses, mixed-gender teams account for 11.4% (male-female) and 9.3% (female-male) of courses, against 19.9% expected under neutral matching, shortfalls of 8.5 and 10.6 percentage points respectively. The corresponding "surplus" falls on same-gender teams, which exceed their simulated share by 9.1 (male-male) and 10.1 (female-female) percentage points. Furthermore, while women's presence grows over time, the gap between observed and expected mixed-gender teams remains remarkably stable after 2005, which is consistent with either persistent barriers or gender-based preferences that may discourage mixed-gender collaboration.
+We next compared the observed team composition with a counterfactual in which instructors were randomly matched within institution, academic year, team size, and academic field, while preserving the observed number of teams in each stratum (Sec. \@ref(sec:methods)). This analysis reveals that mixed-gender courses are consistently *underrepresented* in the actual data compared to this gender-neutral matching process, while same-gender courses are consistently *overrepresented* (Figure \@ref(fig:montecarlo)). Among two-instructor courses, mixed-gender teams account for 11.4% (male-female) and 9.3% (female-male) of courses, against 19.9% expected under neutral matching, shortfalls of 8.5 and 10.6 percentage points respectively. The corresponding "surplus" falls on same-gender teams, which exceed their simulated share by 9.1 (male-male) and 10.1 (female-female) percentage points. Furthermore, while women's presence grows over time, the gap between observed and expected mixed-gender teams remains remarkably stable after 2005, which is consistent with either persistent barriers or gender-based preferences that may discourage mixed-gender collaboration.
 
 ```{r montecarlo, fig.cap = cap}
 cap <- "Comparison of gender composition between actual courses and courses simulated with Monte Carlo. Simulations ensure gender neutrality while keeping constant institutional constraints (i.e., number of teams by size, institution, academic year, and 69 academic fields). Simulated mixed-gender teams consistently exceed observed proportions, highlighting persistent barriers to forming gender-diverse teaching teams." # nolint
@@ -32,7 +32,7 @@ knitr::include_graphics(
 Figure \@ref(fig:montecarlo-by-field) disaggregates the above comparison by academic field, showing that the underrepresentation of mixed teams is consistent across fields, although its size varies substantially. At first glance, the *absolute* shortfall (the gap in percentage points between the simulated and observed share of mixed-gender teams) appears larger in female-rich fields, for example Library Science (57% female instructors; 28 pp shortfall), Medicine (58%; 21 pp), and Education (64%; 19 pp), and is weakly positively correlated with a field's female share across fields ($r = 0.18$). This pattern, however, is partly mechanical: fields with a very skewed gender mix, whether toward women or men, can form few mixed teams in the first place, so there is simply less room for a shortfall. Normalising for this, the *relative* shortfall (the fraction of the expected mixing that fails to materialise) is instead strongly associated with how gender-balanced a field is ($r = 0.47$). In other words, fields closer to a 50/50 instructor mix, such as Media and Communications, English Literature, and Sociology, leave the largest fraction of their potential mixed teams unformed (around 45–60%). This is more consistent with a same-gender preference (homophily) that operates similarly in women-rich and men-rich fields, rather than with women-rich fields behaving differently from men-rich ones.
 
 ```{r montecarlo-by-field, fig.cap = cap}
-cap <- "This figure disaggregates the comparison of proportions between actual (green) and simulated (orange) mixed-gender (MF/FM) courses by academic field. The shaded bar indicates a 95% confidence level of the proportion." # nolint
+cap <- "This figure disaggregates the comparison of proportions between actual (green) and simulated (orange) mixed-gender (MF/FM) courses by academic field. The shaded bar indicates a 95% confidence interval for the proportion." # nolint
 
 knitr::include_graphics(
     here::here(
@@ -41,7 +41,7 @@ knitr::include_graphics(
 )
 ```
 
-Figure \@ref(fig:montecarlo-by-cntry) further shows that the observed proportion of mixed-gender teams consistently fall short of what is expected in the simulations across the US, EU member states, Canada, Great Britain, and the other countries in our sample. Despite temporal variations in the magnitude of these differences, these patterns underscore the robustness of the findings across diverse geographic contexts.
+Figure \@ref(fig:montecarlo-by-cntry) further shows that the observed proportion of mixed-gender teams consistently falls short of simulation expectations across the US, EU member states, Canada, Great Britain, and the other countries in our sample. Although the magnitude of these differences varies over time, the sign is consistent. Therfore, these patterns underscore the robustness of the findings across diverse geographic contexts.
 
 ```{r montecarlo-by-cntry, fig.cap = cap, echo = FALSE}
 cap <- "This figure disaggregates the comparison of proportions between actual (green) and simulated (orange) mixed-gender courses by country. Simulated mixed-gender teams consistently exceed observed proportions in all countries. EU countries are Austria, Denmark, France, Germany, Ireland, Italy, Netherlands, Poland, Portugal, Spain and Sweden." # nolint
@@ -62,7 +62,7 @@ Across countries and academic fields, the total number of courses declined sharp
 
 ```{r covid-coeffs, fig.cap = cap}
 cap <- paste(
-    "**Team composition post-Covid-19 change**. Coefficients and 95% confidence intervals for the post-covid period obtained from the following binomial regressions: (a) probability of single teams being taught by a woman vs. man; (b) probability of courses being taught by one instructor vs. a team (teaching collaboration); (c) probability of teaching teams being mixed-gender vs. same-gender collaborations. The horizontal axis reports the change on the odds scale ($100 \\times (e^{\\beta} - 1)$). All regressions are based on 2.2M syllabi from institutions in thirty-three European countries (excluding teams with three or more collaborators, and authors of unknown gender)." # nolint
+    "**Team composition post-COVID-19 change**. Coefficients and 95% confidence intervals for the post-COVID period obtained from the following binomial regressions: (a) probability of single teams being taught by a woman vs. man; (b) probability of courses being taught by one instructor vs. a team (teaching collaboration); (c) probability of teaching teams being mixed-gender vs. same-gender collaborations. The horizontal axis reports the change on the odds scale ($100 \\times (e^{\\beta} - 1)$). All regressions are based on 2.2M syllabi from institutions in thirty-three European countries (excluding teams with three or more collaborators, and authors of unknown gender)." # nolint
 )
 
 knitr::include_graphics(
@@ -73,11 +73,11 @@ knitr::include_graphics(
 )
 ```
 
-Figure \@ref(fig:covid-simulations) places these changes against the gender-neutral Monte Carlo benchmark for the same dataset. Consistent with the global analysis, mixed-gender teams are persistently rarer than the simulation predicts throughout the period. The gap between observed and simulated mixing is stable before 2020 but widens in 2022, as the observed share of mixed-gender teams falls further below the simulated share. This pattern is consistent with the pandemic, and the lockdown measures implemented across Europe in particular, having hindered the formation of mixed-gender teaching teams, over and above the mechanical effects of the overall drop in course offerings. We read this as suggestive rather than conclusive, given that it rests on a single post-pandemic year and cannot separate the effect of the pandemic from other concurrent trends.
+Figure \@ref(fig:covid-simulations) places these changes against the gender-neutral Monte Carlo benchmark for the same dataset. Consistent with the global analysis, mixed-gender teams are persistently rarer than the simulation predicts throughout the period. The gap between observed and simulated mixing is stable before 2020 but widens in 2022, as the observed share of mixed-gender teams falls further below the simulated share. This pattern is consistent with the pandemic, and the lockdown measures implemented across Europe in particular, which hindered the formation of mixed-gender teaching teams, in addition to the mechanical effects of the overall drop in course offerings. We read this as suggestive rather than conclusive, given that it rests on a single post-pandemic year and cannot separate the effect of the pandemic from other concurrent trends.
 
 ```{r covid-simulations, fig.cap = cap, fig.width = 7, fig.asp = .45}
 cap <- paste(
-    "**Post-Pandemic Team Formation**. Simulated gender-neutral vs observed teaching teams for 2.2M syllabi from institutions in thirty-three European countries. Covid-19 period highlighted (2020-2021). This shows that the gap between mixed-gender and same-gender collaborations widens after Covid." # nolint
+    "**Post-Pandemic Team Formation**. Simulated gender-neutral vs observed teaching teams for 2.2M syllabi from institutions in thirty-three European countries. COVID-19 period highlighted (2020-2021). This shows that the gap between mixed-gender and same-gender collaborations widens after COVID." # nolint
 )
 knitr::include_graphics(
     here::here(
@@ -129,14 +129,14 @@ knitr::include_graphics(
 )
 ```
 
-To examine whether these associations are stable over time, Figure \@ref(fig:temporal-stability) reports the corresponding year-specific estimates and their smoothed trends. The figure shows that the main differences are generally persistent across the period, while also revealing some temporal variation in their magnitude. In particular, the associations with interdisciplinarity and the representation of women among cited authors show relatively clear changes over time, whereas the differences in conventionality and atypicality are more stable. The temporal patterns are discussed in greater detail alongside the corresponding outcomes below.
+To examine whether these associations are stable over time, Figure \@ref(fig:temporal-stability) reports the corresponding year-specific estimates and their smoothed trends. The figure shows that the main differences are generally persistent across the period, while also revealing some temporal variation in their magnitude. In particular, the associations with interdisciplinarity and the representation of women among cited authors change over time, whereas differences in conventionality and atypicality remain more stable. The temporal patterns are discussed in greater detail alongside the corresponding outcomes below.
 
 ## Heterogeneity
 
 Figure \@ref(fig:stem) highlights several key differences between STEM and non-STEM fields, based on separate models estimated for STEM fields compared against results from the full sample.^[
     We converted CIP fields into ISCED-F broad categories and considered STEM the following: (1) Natural Sciences, Mathematics, and Statistics,
     (2) Information and Communication Technologies (ICTs), and (3) Engineering, Manufacturing, and Construction.
-]. The gap in female-author citations associated with women instructors remains consistent but is significantly smaller in STEM fields, roughly half the size observed in all fields. The positive association between mixed-gender teams and conventional readings is larger in STEM fields. Conversely, the gap in atypicality widens for women teaching alone, although the effect has been diminishing over time. In contrast, the gap in the age of assigned readings between women and men teaching alone is smaller in STEM. With respect to interdisciplinarity, the estimated differences are small and not consistently significant across years. As a result, the evidence for heterogeneity in interdisciplinarity within STEM is inconclusive.
+] The gap in female-author citations associated with women instructors remains consistent but is significantly smaller in STEM fields, roughly half the size observed in all fields. The positive association between mixed-gender teams and conventional readings is larger in STEM fields. Conversely, the gap in atypicality widens for women teaching alone, although the effect has been diminishing over time. In contrast, the gap in the age of assigned readings between women and men teaching alone is smaller in STEM. With respect to interdisciplinarity, the estimated differences are small and not consistently significant across years. As a result, the evidence for heterogeneity in interdisciplinarity within STEM is inconclusive.
 
 ```{r stem, fig.cap = cap, fig.asp = 1, fig.width = 9}
 cap <- paste(
@@ -156,7 +156,7 @@ Finally, we have assessed the role of instructor seniority within mixed-gender t
 
 ### Age and seniority composition
 
-Gender gaps could be an artifact of the changing age and seniority composition of the academic workforce rather than team gender composition itself: if senior staff (disproportionately men) teach broad introductory courses while junior women teach specialist courses, the gaps we observe would operate entirely through course level. We cannot observe instructor age directly, but we test the observable implications of this mechanism.
+Gender gaps could be an artefact of the changing age and seniority composition of the academic workforce rather than team gender composition itself: if senior staff (disproportionately men) teach broad introductory courses while junior women teach specialist courses, the gaps we observe would operate entirely through course level. We cannot observe instructor age directly, but we test the observable implications of this mechanism.
 
 First, if the gaps reflected a seniority-via-course-type sorting, they should collapse once we condition on course level. They do not. Allowing the team contrasts to vary by course level (basic, advanced, graduate) leaves the within-level estimates close to the level-adjusted pooled estimates for the key contrasts; the female-author gap, the lower age of readings for courses involving women, and the mixed-gender conventionality gap all persist within each level rather than shrinking toward zero (Figure \@ref(fig:age-level), SI). The descriptive composition is also inconsistent with the mechanism: the female share of solo-taught courses is essentially flat across levels (43.9% basic, 41.1% advanced, 39.9% graduate), rather than showing the strong concentration of women in specialist courses the account requires.
 
