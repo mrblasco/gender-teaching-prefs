@@ -19,10 +19,9 @@ author:
 
 institute:
 - id: jrc
-  name: European Commission, Joint Research Centre
+  name: Joint Research Centre, European Commission, Brussels, Belgium
 - id: dulbea
-  name: Université libre de Bruxelles
-
+  name: DULBEA, Université libre de Bruxelles, Brussels, Belgium
 
 abstract: |
   This study examines how academic teaching teams form and how their gender composition is associated with course design and gender disparities in academic recognition. Analysing over five million syllabi from higher education in fifteen countries, we document a persistent underrepresentation of mixed-gender co-teaching teams, which occur 50% less frequently than expected under gender-neutral team formation. We examine how team gender composition relates to interdisciplinarity, the novelty of reading materials, and the reppresentation of women authors in assigned readings. Courses taught by mixed-gender teams are significantly more interdisciplinary than those taught by same-gender teams. Male-only teams cite substantially fewer female authors than female-only teams, and this gap persists in mixed-gender teams. Courses taught by solo female instructors or teams including at least one woman tend to incorporate more recent reading materials. However, mixed-gender teams tend to rely more on conventional readings and fewer readings at the research frontier. These findings reveal persistent gendered patterns in teaching collaboration and course content, while highlighting the relationship between team composition, interdiscipliniarity, and the representation of women authors in academic teaching.
