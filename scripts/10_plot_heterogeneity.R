@@ -192,7 +192,7 @@ p_leading <- leading_df %>%
 
 ggsave(
     file.path(out_dir, "supp_leading_instructor.pdf"),
-    p_leading, device = cairo_pdf, width = 7, height = 10, units = "in"
+    p_leading, device = cairo_pdf, width = 5, height = 7, units = "in"
 )
 say("Figure: supp_leading_instructor.pdf")
 
@@ -295,7 +295,7 @@ p_t2 <- ggplot(t2_gaps, aes(x = year, y = estimate,
     theme(legend.position = "none")
 
 ggsave(file.path(age_dir, "t2_fig_gap_vs_share.pdf"), p_t2,
-       width = 8, height = 12)
+       width = 7, height = 7)
 say("Figure: age_confound/t2_fig_gap_vs_share.pdf")
 
 # ----------------------------------------------------------------------

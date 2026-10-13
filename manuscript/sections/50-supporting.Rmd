@@ -233,7 +233,7 @@ knitr::include_graphics(
 
 Figure \@ref(fig:leading) illustrates, for all selected dependent variables, the estimated differences relative to single-male courses for mixed-gender teams led by a female instructor (FM) versus those led by a male instructor (MF), as identified by the order in the syllabus. Overall, there are no systematic differences across outcomes, except for the ratio of female authors cited. Specifically, mixed-gender teams led by a female instructor cite about 1.6 percentage points more women authors than those led by a male instructor. Aside from this, the analysis is consistent with the main models that ignore instructor order in the syllabus.
 
-```{r leading, fig.cap = cap, fig.asp = 1.3, fig.width = 7}
+```{r leading, fig.cap = cap, fig.width = 4}
 cap <- paste(
     "**Leading instructor within mixed-gender teams**. Estimates and 95% confidence intervals for differences relative to courses taught by a single male instructor, for mixed-gender teams split by whether the first instructor listed in the syllabus is female (\"female leading\", FM) or male (\"male leading\", MF). Estimates are from separate mixed-effects regressions in each academic year, controlling for country, field, institution, course level, probability that the document is a syllabus, and number of readings, with weights proportional to the square root of the number of readings. Smoothed curves show local estimates averaged across years, weighted by the precision (standard errors) of the estimates." # nolint
 )
