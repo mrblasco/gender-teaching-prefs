@@ -18,3 +18,9 @@ This study investigates how academics' preferences for solo teaching or co-teach
 - Gender representation in cited authors
 
 Our findings highlight the structural patterns behind gendered teaching practices in higher education and offer evidence-based insights into improving diversity and collaboration in academia.
+
+## 📦 Data and code availability
+
+- **Aggregate data** behind every figure and table: https://doi.org/10.5281/zenodo.25718291 (also in [`replication/`](./replication)).
+- The syllabus-level microdata are licensed by [Open Syllabus](https://opensyllabus.org) and cannot be shared.
+- Code: MIT license (see `LICENSE`). Supplementary Material and standalone figures are built with `make pdf` (in `manuscript/`) and `Rscript scripts/13_export_figures.R`.

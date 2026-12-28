@@ -56,7 +56,16 @@ knitr::opts_chunk$set(
     warning = FALSE,
     error = TRUE
 )
-sections <- list.files("sections", pattern = "*.Rmd", full.names = TRUE)
+# The Supplementary Material is a separate document (supplement.Rmd).
+sections <- setdiff(
+    list.files("sections", pattern = "*.Rmd", full.names = TRUE),
+    "sections/50-supporting.Rmd"
+)
+
+# Numbers of Supplementary items (Table S1, Section S1.2, ...), read from
+# the compiled supplement so that cross-references never drift.
+source("R/si_refs.R")
+source("R/figure_legends.R")
 ```
 
 ```{r sections, child = sections}
@@ -70,18 +79,25 @@ sections <- list.files("sections", pattern = "*.Rmd", full.names = TRUE)
 
 # Acknowledgements {-}
 
-The contents of this publication do not necessarily reflect the position or opinion of the European Commission or the Joint Research Centre.
+The contents of this publication do not necessarily reflect the position or opinion of the European Commission or the Joint Research Centre. This manuscript was posted on a preprint: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5284877
+
+# Competing Interests {-}
+
+The authors declare no competing interests.
 
 # Data Availability Statement {-}
 
-All the datasets generated during the current study are available online in the [name of repository], [persistent web link or DOI]. The raw data will be available from the corresponding author upon reasonable request and if the request meets the contractual agreements with OpenSyllabus.
+The raw syllabus data (microdata) were provided under license by Open Syllabus to the Joint Research Centre and cannot be shared publicly because of the contractual terms of that license. Access to the data can be requested directly from Open Syllabus (https://opensyllabus.org). All aggregate data underlying the tables, figures, and regression estimates reported in the paper and the Supplementary Material are available in the Zenodo repository at https://doi.org/10.5281/zenodo.25718291.
 
-All the scripts and code used in the analyses is available at [GitHub link or DOI]. This includes two repositories one with all the Python scripts used to compute the interdisciplinarity score [LINK or DOI] and another with Rscripts to analyse the data and create the figures [LINK or DOI].
+All the scripts and code used in the analyses are available at [GitHub link or DOI]. This includes two repositories: one with the Python scripts used to compute the interdisciplinarity score [LINK or DOI] and another with the R scripts used to analyse the data and create the figures [LINK or DOI].
+
+# Figure Legends {-}
+
+```{r figure-legends, results = "asis"}
+print_figure_legends()
+```
 
 # References {-}
 
 ::: {#refs}
 :::
-
-```{r appendix, child = "50-supporting.Rmd", eval = FALSE}
-```

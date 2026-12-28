@@ -1,0 +1,37 @@
+"formation","team_label","year","value","percent"
+"Simulated (gender-neutral)","Female-only",2017,85989,0.363437715290428
+"Observed","Female-only",2017,91184,0.385353979308946
+"Simulated (gender-neutral)","Mixed-gender",2017,20546,0.0868389130976885
+"Observed","Mixed-gender",2017,9631,0.0407017039691663
+"Simulated (gender-neutral)","Male-only",2017,130064,0.549723371611883
+"Observed","Male-only",2017,135809,0.573944316721888
+"Simulated (gender-neutral)","Female-only",2018,89152,0.356389889387695
+"Observed","Female-only",2018,94322,0.377111511812472
+"Simulated (gender-neutral)","Mixed-gender",2018,21443,0.0857195396417393
+"Observed","Mixed-gender",2018,10300,0.0411807274195676
+"Simulated (gender-neutral)","Male-only",2018,139558,0.557890570970566
+"Observed","Male-only",2018,145495,0.581707760767961
+"Simulated (gender-neutral)","Female-only",2019,110279,0.372218378195933
+"Observed","Female-only",2019,117574,0.396844791272884
+"Simulated (gender-neutral)","Mixed-gender",2019,27289,0.0921069951902793
+"Observed","Mixed-gender",2019,11898,0.0401590430415294
+"Simulated (gender-neutral)","Male-only",2019,158707,0.535674626613788
+"Observed","Male-only",2019,166800,0.562996165685586
+"Simulated (gender-neutral)","Female-only",2020,115596,0.373320242989507
+"Observed","Female-only",2020,123975,0.400428286273522
+"Simulated (gender-neutral)","Mixed-gender",2020,31195,0.100745051559376
+"Observed","Mixed-gender",2020,13352,0.0431257792161651
+"Simulated (gender-neutral)","Male-only",2020,162852,0.525934705451116
+"Observed","Male-only",2020,172279,0.556445934510313
+"Simulated (gender-neutral)","Female-only",2021,76576,0.340584512335603
+"Observed","Female-only",2021,84435,0.375532042643468
+"Simulated (gender-neutral)","Mixed-gender",2021,28227,0.125544283191823
+"Observed","Mixed-gender",2021,11560,0.0514141104158049
+"Simulated (gender-neutral)","Male-only",2021,120034,0.533871204472573
+"Observed","Male-only",2021,128846,0.573053846940727
+"Simulated (gender-neutral)","Female-only",2022,61532,0.346825240255897
+"Observed","Female-only",2022,67914,0.382762876836629
+"Simulated (gender-neutral)","Mixed-gender",2022,23529,0.132621255248992
+"Observed","Mixed-gender",2022,9755,0.0549791186433036
+"Simulated (gender-neutral)","Male-only",2022,92354,0.52055350449511
+"Observed","Male-only",2022,99762,0.562258004520067

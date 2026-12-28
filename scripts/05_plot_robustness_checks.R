@@ -103,6 +103,17 @@ coeff_panel <- function(coeffs, percent = FALSE) {
     p
 }
 
+# Collect the coefficients behind each robustness panel so that they can
+# be exported as aggregate data (see replication/).
+robust_coeffs <- list()
+
+record_coeffs <- function(coeffs, figure, panel, spec) {
+    robust_coeffs[[length(robust_coeffs) + 1]] <<- coeffs |>
+        dplyr::mutate(figure = figure, panel = panel, specification = spec) |>
+        dplyr::select(figure, panel, specification, term, estimate,
+                      std.error, conf.low, conf.high)
+}
+
 save_fig <- function(plot, name, width = 7, height = 4) {
     out <- file.path(out_dir, name)
     ggsave(out, plot, device = cairo_pdf, width = width, height = height)
@@ -116,9 +127,9 @@ interdisc <- syllabi_merged %>%
     filter(!is.na(mean_intdisc)) %>%
     mutate(interdisc = rank_percentile(mean_intdisc), .by = year)
 
-p_interdisc <- fit_full(interdisc, "interdisc") %>%
-    tidy_team() %>%
-    coeff_panel()
+coeffs_interdisc <- fit_full(interdisc, "interdisc") %>% tidy_team()
+record_coeffs(coeffs_interdisc, "robust_interdisc", "A", "percentile rank")
+p_interdisc <- coeff_panel(coeffs_interdisc)
 save_fig(p_interdisc, "robust_interdisc.pdf", width = 5, height = 3.5)
 
 # ======================================================================
@@ -136,19 +147,20 @@ women <- syllabi_merged %>%
         .by = year
     )
 
-p_women_lmm <- fit_full(women, "female_ratio") %>%
-    tidy_team() %>%
-    coeff_panel(percent = TRUE)
+coeffs_women_lmm <- fit_full(women, "female_ratio") %>% tidy_team()
+record_coeffs(coeffs_women_lmm, "robust_women", "A", "linear mixed model")
+p_women_lmm <- coeff_panel(coeffs_women_lmm, percent = TRUE)
 
 fit_qp <- glm(
     female_authors ~ team + year + country + field + offset(log(total_authors)),
     family = quasipoisson, data = women, subset = total_authors > 0
 )
-p_women_qp <- broom::tidy(fit_qp) %>%
+coeffs_women_qp <- broom::tidy(fit_qp) %>%
     filter(grepl("^team", term)) %>%
     mutate(conf.low = estimate - 1.96 * std.error,
-           conf.high = estimate + 1.96 * std.error) %>%
-    coeff_panel()
+           conf.high = estimate + 1.96 * std.error)
+record_coeffs(coeffs_women_qp, "robust_women", "B", "quasi-Poisson")
+p_women_qp <- coeff_panel(coeffs_women_qp)
 
 p_women <- (p_women_lmm + p_women_qp) + plot_annotation(tag_levels = "A")
 save_fig(p_women, "robust_women.pdf", width = 7, height = 4)
@@ -168,6 +180,8 @@ coeffs_conv <- bind_rows(
     tidy_team(fit_full(conventional, "conventional"), "pr"),
     tidy_team(fit_full(conventional, "conventional_log"), "log")
 )
+record_coeffs(filter(coeffs_conv, model == "pr"), "robust_conventional", "A", "percentile rank")
+record_coeffs(filter(coeffs_conv, model == "log"), "robust_conventional", "B", "log")
 p_conv <- (coeff_panel(filter(coeffs_conv, model == "pr")) +
            coeff_panel(filter(coeffs_conv, model == "log"))) +
     plot_annotation(tag_levels = "A")
@@ -188,6 +202,8 @@ coeffs_atyp <- bind_rows(
     tidy_team(fit_full(atypical, "atypical"), "pr"),
     tidy_team(fit_full(atypical, "atypical_log"), "log")
 )
+record_coeffs(filter(coeffs_atyp, model == "pr"), "robust_atypical", "A", "percentile rank")
+record_coeffs(filter(coeffs_atyp, model == "log"), "robust_atypical", "B", "log")
 p_atyp <- (coeff_panel(filter(coeffs_atyp, model == "pr")) +
            coeff_panel(filter(coeffs_atyp, model == "log"))) +
     plot_annotation(tag_levels = "A")
@@ -208,10 +224,18 @@ coeffs_age <- bind_rows(
     tidy_team(fit_full(age_readings, "age_readings"), "pr"),
     tidy_team(fit_full(age_readings, "age_readings_log"), "log")
 )
+record_coeffs(filter(coeffs_age, model == "pr"), "robust_age_readings", "A", "percentile rank")
+record_coeffs(filter(coeffs_age, model == "log"), "robust_age_readings", "B", "log")
 p_age <- (coeff_panel(filter(coeffs_age, model == "pr")) +
           coeff_panel(filter(coeffs_age, model == "log"))) +
     plot_annotation(tag_levels = "A")
 save_fig(p_age, "robust_age_readings.pdf", width = 7, height = 4)
+
+write.csv(
+    dplyr::bind_rows(robust_coeffs),
+    file.path(out_dir, "data_robustness_coefficients.csv"),
+    row.names = FALSE
+)
 
 log_msg("")
 log_msg("Done. Robustness figures written to %s", out_dir)

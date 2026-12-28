@@ -2,17 +2,28 @@ OUTDIR := build
 INPUT := main.Rmd 
 FILES := $(wildcard sections/*.Rmd) refs.bib _output.yml
 PDF := $(OUTDIR)/main.pdf
+SUPP := $(OUTDIR)/supplement.pdf
 
 OPTS := output_dir = "$(OUTDIR)", output_format = "bookdown::pdf_document2"
 
 # ---- Targets 
 
-pdf :  $(OUTDIR) $(PDF)
+pdf :  $(OUTDIR) $(SUPP) $(PDF)
+supplement : $(OUTDIR) $(SUPP)
 
 $(OUTDIR):
 	@mkdir -p "$@"
 
-$(PDF): $(INPUT) $(FILES)
+# The Supplementary Material is compiled separately and first: the main
+# text reads the resolved numbers of its tables/figures from its .aux.
+$(SUPP): supplement.Rmd sections/50-supporting.Rmd refs.bib _output.yml
+	@echo "🚀 Rendering $@..."
+	@Rscript -e 'rmarkdown::render("supplement.Rmd", $(OPTS))'
+	@# rmarkdown deletes the .aux; recompile once to keep it (read by R/si_refs.R)
+	@xelatex -interaction=nonstopmode -halt-on-error -output-directory=$(OUTDIR) $(OUTDIR)/supplement.tex > /dev/null
+	@echo "Done"
+
+$(PDF): $(INPUT) $(FILES) $(SUPP) R/si_refs.R
 	@echo "🚀 Rendering $@..."
 	@Rscript -e 'rmarkdown::render("$<", $(OPTS))'
 	@echo "Done"

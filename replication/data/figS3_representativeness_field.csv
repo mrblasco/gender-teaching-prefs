@@ -1,0 +1,361 @@
+"year","field","source","ratio","corr"
+2000,"Agriculture Forestry Fisheries and Veterinary","OpenSyllabus (OS)",0.210526315789474,0.883505813047554
+2000,"Agriculture Forestry Fisheries and Veterinary","NCES",0.441833137485311,0.883505813047554
+2000,"Arts and Humanities","OpenSyllabus (OS)",0.610958218663998,0.579518862376517
+2000,"Arts and Humanities","NCES",0.961608113002535,0.579518862376517
+2000,"Business Administration and Law","OpenSyllabus (OS)",0.340092165898618,0.707772182004347
+2000,"Business Administration and Law","NCES",0.467406380027739,0.707772182004347
+2000,"Education","OpenSyllabus (OS)",0.984293193717278,0.772965478866902
+2000,"Education","NCES",1.84911504424779,0.772965478866902
+2000,"Engineering Manufacturing and Construction","OpenSyllabus (OS)",0.309477756286267,0.25005117147192
+2000,"Engineering Manufacturing and Construction","NCES",0.187934514465127,0.25005117147192
+2000,"Health and Welfare","OpenSyllabus (OS)",1.26050420168067,0.138800579917928
+2000,"Health and Welfare","NCES",2.10854503464203,0.138800579917928
+2000,"Information and Communication Technologies","OpenSyllabus (OS)",0.266924564796905,0.291015830330019
+2000,"Information and Communication Technologies","NCES",0.196652719665272,0.291015830330019
+2000,"Natural Sciences Mathematics and Statistics","OpenSyllabus (OS)",0.269279931827865,0.905561594728126
+2000,"Natural Sciences Mathematics and Statistics","NCES",0.567111735769501,0.905561594728126
+2000,"Social Sciences Journalism and Information","OpenSyllabus (OS)",0.47878566203365,0.903010566227465
+2000,"Social Sciences Journalism and Information","NCES",1.20471281296024,0.903010566227465
+2001,"Agriculture Forestry Fisheries and Veterinary","OpenSyllabus (OS)",0.346666666666667,0.883505813047554
+2001,"Agriculture Forestry Fisheries and Veterinary","NCES",0.533678756476684,0.883505813047554
+2001,"Arts and Humanities","OpenSyllabus (OS)",0.6270783847981,0.579518862376517
+2001,"Arts and Humanities","NCES",0.962085308056872,0.579518862376517
+2001,"Business Administration and Law","OpenSyllabus (OS)",0.35700325732899,0.707772182004347
+2001,"Business Administration and Law","NCES",0.507823613086771,0.707772182004347
+2001,"Education","OpenSyllabus (OS)",1.30754352030948,0.772965478866902
+2001,"Education","NCES",1.82141270546424,0.772965478866902
+2001,"Engineering Manufacturing and Construction","OpenSyllabus (OS)",0.267624020887728,0.25005117147192
+2001,"Engineering Manufacturing and Construction","NCES",0.203412073490814,0.25005117147192
+2001,"Health and Welfare","OpenSyllabus (OS)",1.6046511627907,0.138800579917928
+2001,"Health and Welfare","NCES",1.87224669603524,0.138800579917928
+2001,"Information and Communication Technologies","OpenSyllabus (OS)",0.276692412539755,0.291015830330019
+2001,"Information and Communication Technologies","NCES",0.230312035661218,0.291015830330019
+2001,"Natural Sciences Mathematics and Statistics","OpenSyllabus (OS)",0.290103492884864,0.905561594728126
+2001,"Natural Sciences Mathematics and Statistics","NCES",0.57336995807431,0.905561594728126
+2001,"Social Sciences Journalism and Information","OpenSyllabus (OS)",0.53941565600882,0.903010566227465
+2001,"Social Sciences Journalism and Information","NCES",1.19871402327006,0.903010566227465
+2002,"Agriculture Forestry Fisheries and Veterinary","OpenSyllabus (OS)",0.409448818897638,0.883505813047554
+2002,"Agriculture Forestry Fisheries and Veterinary","NCES",0.461442786069652,0.883505813047554
+2002,"Arts and Humanities","OpenSyllabus (OS)",0.579636723094032,0.579518862376517
+2002,"Arts and Humanities","NCES",0.984090909090909,0.579518862376517
+2002,"Business Administration and Law","OpenSyllabus (OS)",0.408527131782946,0.707772182004347
+2002,"Business Administration and Law","NCES",0.60522496371553,0.707772182004347
+2002,"Education","OpenSyllabus (OS)",1.39575033200531,0.772965478866902
+2002,"Education","NCES",1.95765027322404,0.772965478866902
+2002,"Engineering Manufacturing and Construction","OpenSyllabus (OS)",0.237745098039216,0.25005117147192
+2002,"Engineering Manufacturing and Construction","NCES",0.21394345951126,0.25005117147192
+2002,"Health and Welfare","OpenSyllabus (OS)",1.61073825503356,0.138800579917928
+2002,"Health and Welfare","NCES",2.34688995215311,0.138800579917928
+2002,"Information and Communication Technologies","OpenSyllabus (OS)",0.2740625,0.291015830330019
+2002,"Information and Communication Technologies","NCES",0.261345852895149,0.291015830330019
+2002,"Natural Sciences Mathematics and Statistics","OpenSyllabus (OS)",0.314274601322443,0.905561594728126
+2002,"Natural Sciences Mathematics and Statistics","NCES",0.597695990424895,0.905561594728126
+2002,"Social Sciences Journalism and Information","OpenSyllabus (OS)",0.537392222417737,0.903010566227465
+2002,"Social Sciences Journalism and Information","NCES",1.23148445014428,0.903010566227465
+2003,"Agriculture Forestry Fisheries and Veterinary","OpenSyllabus (OS)",0.309644670050761,0.883505813047554
+2003,"Agriculture Forestry Fisheries and Veterinary","NCES",0.555837563451777,0.883505813047554
+2003,"Arts and Humanities","OpenSyllabus (OS)",0.580847562229994,0.579518862376517
+2003,"Arts and Humanities","NCES",0.979545454545454,0.579518862376517
+2003,"Business Administration and Law","OpenSyllabus (OS)",0.422152560083595,0.707772182004347
+2003,"Business Administration and Law","NCES",0.52129221732746,0.707772182004347
+2003,"Education","OpenSyllabus (OS)",1.43274244004171,0.772965478866902
+2003,"Education","NCES",1.94813829787234,0.772965478866902
+2003,"Engineering Manufacturing and Construction","OpenSyllabus (OS)",0.237841043890866,0.25005117147192
+2003,"Engineering Manufacturing and Construction","NCES",0.208562271062271,0.25005117147192
+2003,"Health and Welfare","OpenSyllabus (OS)",1.53395784543326,0.138800579917928
+2003,"Health and Welfare","NCES",2.075,0.138800579917928
+2003,"Information and Communication Technologies","OpenSyllabus (OS)",0.31190019193858,0.291015830330019
+2003,"Information and Communication Technologies","NCES",0.255072463768116,0.291015830330019
+2003,"Natural Sciences Mathematics and Statistics","OpenSyllabus (OS)",0.338252483927528,0.905561594728126
+2003,"Natural Sciences Mathematics and Statistics","NCES",0.60990391722099,0.905561594728126
+2003,"Social Sciences Journalism and Information","OpenSyllabus (OS)",0.523093447905478,0.903010566227465
+2003,"Social Sciences Journalism and Information","NCES",1.2550505050505,0.903010566227465
+2004,"Agriculture Forestry Fisheries and Veterinary","OpenSyllabus (OS)",0.285714285714286,0.883505813047554
+2004,"Agriculture Forestry Fisheries and Veterinary","NCES",0.597093791281374,0.883505813047554
+2004,"Arts and Humanities","OpenSyllabus (OS)",0.631495005456224,0.579518862376517
+2004,"Arts and Humanities","NCES",1.04767533490938,0.579518862376517
+2004,"Business Administration and Law","OpenSyllabus (OS)",0.386276715410574,0.707772182004347
+2004,"Business Administration and Law","NCES",0.57,0.707772182004347
+2004,"Education","OpenSyllabus (OS)",1.40090909090909,0.772965478866902
+2004,"Education","NCES",1.93021201413428,0.772965478866902
+2004,"Engineering Manufacturing and Construction","OpenSyllabus (OS)",0.221917808219178,0.25005117147192
+2004,"Engineering Manufacturing and Construction","NCES",0.21472134595163,0.25005117147192
+2004,"Health and Welfare","OpenSyllabus (OS)",1.6579476861167,0.138800579917928
+2004,"Health and Welfare","NCES",2.35460992907801,0.138800579917928
+2004,"Information and Communication Technologies","OpenSyllabus (OS)",0.316712444538348,0.291015830330019
+2004,"Information and Communication Technologies","NCES",0.265687583444593,0.291015830330019
+2004,"Natural Sciences Mathematics and Statistics","OpenSyllabus (OS)",0.375379584209297,0.905561594728126
+2004,"Natural Sciences Mathematics and Statistics","NCES",0.620887803476512,0.905561594728126
+2004,"Social Sciences Journalism and Information","OpenSyllabus (OS)",0.565461758871501,0.903010566227465
+2004,"Social Sciences Journalism and Information","NCES",1.23303377750232,0.903010566227465
+2005,"Agriculture Forestry Fisheries and Veterinary","OpenSyllabus (OS)",0.478494623655914,0.883505813047554
+2005,"Agriculture Forestry Fisheries and Veterinary","NCES",0.567708333333333,0.883505813047554
+2005,"Arts and Humanities","OpenSyllabus (OS)",0.675946827188362,0.579518862376517
+2005,"Arts and Humanities","NCES",0.996890788962301,0.579518862376517
+2005,"Business Administration and Law","OpenSyllabus (OS)",0.377306090061496,0.707772182004347
+2005,"Business Administration and Law","NCES",0.676724137931034,0.707772182004347
+2005,"Education","OpenSyllabus (OS)",1.53463414634146,0.772965478866902
+2005,"Education","NCES",2.01065375302663,0.772965478866902
+2005,"Engineering Manufacturing and Construction","OpenSyllabus (OS)",0.270018621973929,0.25005117147192
+2005,"Engineering Manufacturing and Construction","NCES",0.22617680826636,0.25005117147192
+2005,"Health and Welfare","OpenSyllabus (OS)",1.45544554455446,0.138800579917928
+2005,"Health and Welfare","NCES",2.30769230769231,0.138800579917928
+2005,"Information and Communication Technologies","OpenSyllabus (OS)",0.270036991368681,0.291015830330019
+2005,"Information and Communication Technologies","NCES",0.244198895027624,0.291015830330019
+2005,"Natural Sciences Mathematics and Statistics","OpenSyllabus (OS)",0.413752789882028,0.905561594728126
+2005,"Natural Sciences Mathematics and Statistics","NCES",0.654227167865382,0.905561594728126
+2005,"Social Sciences Journalism and Information","OpenSyllabus (OS)",0.565962761126249,0.903010566227465
+2005,"Social Sciences Journalism and Information","NCES",1.25580665411174,0.903010566227465
+2006,"Agriculture Forestry Fisheries and Veterinary","OpenSyllabus (OS)",0.373626373626374,0.883505813047554
+2006,"Agriculture Forestry Fisheries and Veterinary","NCES",0.649025069637883,0.883505813047554
+2006,"Arts and Humanities","OpenSyllabus (OS)",0.711307692307692,0.579518862376517
+2006,"Arts and Humanities","NCES",0.989807474518686,0.579518862376517
+2006,"Business Administration and Law","OpenSyllabus (OS)",0.416037281054154,0.707772182004347
+2006,"Business Administration and Law","NCES",0.635338345864662,0.707772182004347
+2006,"Education","OpenSyllabus (OS)",1.77808727948004,0.772965478866902
+2006,"Education","NCES",1.87089201877934,0.772965478866902
+2006,"Engineering Manufacturing and Construction","OpenSyllabus (OS)",0.221149979895456,0.25005117147192
+2006,"Engineering Manufacturing and Construction","NCES",0.253447373014488,0.25005117147192
+2006,"Health and Welfare","OpenSyllabus (OS)",1.75970149253731,0.138800579917928
+2006,"Health and Welfare","NCES",2.12156862745098,0.138800579917928
+2006,"Information and Communication Technologies","OpenSyllabus (OS)",0.316448899230356,0.291015830330019
+2006,"Information and Communication Technologies","NCES",0.272329246935201,0.291015830330019
+2006,"Natural Sciences Mathematics and Statistics","OpenSyllabus (OS)",0.40983606557377,0.905561594728126
+2006,"Natural Sciences Mathematics and Statistics","NCES",0.675437459494491,0.905561594728126
+2006,"Social Sciences Journalism and Information","OpenSyllabus (OS)",0.601415533618923,0.903010566227465
+2006,"Social Sciences Journalism and Information","NCES",1.34676119883983,0.903010566227465
+2007,"Agriculture Forestry Fisheries and Veterinary","OpenSyllabus (OS)",0.318840579710145,0.883505813047554
+2007,"Agriculture Forestry Fisheries and Veterinary","NCES",0.660287081339713,0.883505813047554
+2007,"Arts and Humanities","OpenSyllabus (OS)",0.70167561933777,0.579518862376517
+2007,"Arts and Humanities","NCES",0.951900698215671,0.579518862376517
+2007,"Business Administration and Law","OpenSyllabus (OS)",0.427079646017699,0.707772182004347
+2007,"Business Administration and Law","NCES",0.73928157589803,0.707772182004347
+2007,"Education","OpenSyllabus (OS)",1.92584745762712,0.772965478866902
+2007,"Education","NCES",2.06562054208274,0.772965478866902
+2007,"Engineering Manufacturing and Construction","OpenSyllabus (OS)",0.246903385631709,0.25005117147192
+2007,"Engineering Manufacturing and Construction","NCES",0.261358085002443,0.25005117147192
+2007,"Health and Welfare","OpenSyllabus (OS)",1.80191693290735,0.138800579917928
+2007,"Health and Welfare","NCES",2.15607985480944,0.138800579917928
+2007,"Information and Communication Technologies","OpenSyllabus (OS)",0.313209689629069,0.291015830330019
+2007,"Information and Communication Technologies","NCES",0.251134644478064,0.291015830330019
+2007,"Natural Sciences Mathematics and Statistics","OpenSyllabus (OS)",0.419340423630351,0.905561594728126
+2007,"Natural Sciences Mathematics and Statistics","NCES",0.687575831108954,0.905561594728126
+2007,"Social Sciences Journalism and Information","OpenSyllabus (OS)",0.674953250467495,0.903010566227465
+2007,"Social Sciences Journalism and Information","NCES",1.40818330605565,0.903010566227465
+2008,"Agriculture Forestry Fisheries and Veterinary","OpenSyllabus (OS)",0.406040268456376,0.883505813047554
+2008,"Agriculture Forestry Fisheries and Veterinary","NCES",0.726896551724138,0.883505813047554
+2008,"Arts and Humanities","OpenSyllabus (OS)",0.744320961766967,0.579518862376517
+2008,"Arts and Humanities","NCES",1.05614035087719,0.579518862376517
+2008,"Business Administration and Law","OpenSyllabus (OS)",0.465088931353815,0.707772182004347
+2008,"Business Administration and Law","NCES",0.650406504065041,0.707772182004347
+2008,"Education","OpenSyllabus (OS)",1.94535519125683,0.772965478866902
+2008,"Education","NCES",2.03985171455051,0.772965478866902
+2008,"Engineering Manufacturing and Construction","OpenSyllabus (OS)",0.267509395285275,0.25005117147192
+2008,"Engineering Manufacturing and Construction","NCES",0.274525701313443,0.25005117147192
+2008,"Health and Welfare","OpenSyllabus (OS)",2.03829160530191,0.138800579917928
+2008,"Health and Welfare","NCES",2.19507575757576,0.138800579917928
+2008,"Information and Communication Technologies","OpenSyllabus (OS)",0.348234876707468,0.291015830330019
+2008,"Information and Communication Technologies","NCES",0.288392213410238,0.291015830330019
+2008,"Natural Sciences Mathematics and Statistics","OpenSyllabus (OS)",0.451348094592559,0.905561594728126
+2008,"Natural Sciences Mathematics and Statistics","NCES",0.716265845278995,0.905561594728126
+2008,"Social Sciences Journalism and Information","OpenSyllabus (OS)",0.710159070947594,0.903010566227465
+2008,"Social Sciences Journalism and Information","NCES",1.4016880275086,0.903010566227465
+2009,"Agriculture Forestry Fisheries and Veterinary","OpenSyllabus (OS)",0.503325942350333,0.883505813047554
+2009,"Agriculture Forestry Fisheries and Veterinary","NCES",0.783244680851064,0.883505813047554
+2009,"Arts and Humanities","OpenSyllabus (OS)",0.77524061143612,0.579518862376517
+2009,"Arts and Humanities","NCES",1.04256215760641,0.579518862376517
+2009,"Business Administration and Law","OpenSyllabus (OS)",0.496581646068893,0.707772182004347
+2009,"Business Administration and Law","NCES",0.611238532110092,0.707772182004347
+2009,"Education","OpenSyllabus (OS)",1.91016548463357,0.772965478866902
+2009,"Education","NCES",2.0203609440074,0.772965478866902
+2009,"Engineering Manufacturing and Construction","OpenSyllabus (OS)",0.299043062200957,0.25005117147192
+2009,"Engineering Manufacturing and Construction","NCES",0.271561771561772,0.25005117147192
+2009,"Health and Welfare","OpenSyllabus (OS)",2.46335403726708,0.138800579917928
+2009,"Health and Welfare","NCES",2.41188118811881,0.138800579917928
+2009,"Information and Communication Technologies","OpenSyllabus (OS)",0.389042882765368,0.291015830330019
+2009,"Information and Communication Technologies","NCES",0.276984126984127,0.291015830330019
+2009,"Natural Sciences Mathematics and Statistics","OpenSyllabus (OS)",0.493399450512632,0.905561594728126
+2009,"Natural Sciences Mathematics and Statistics","NCES",0.762843068261787,0.905561594728126
+2009,"Social Sciences Journalism and Information","OpenSyllabus (OS)",0.738318512530315,0.903010566227465
+2009,"Social Sciences Journalism and Information","NCES",1.40354567307692,0.903010566227465
+2010,"Agriculture Forestry Fisheries and Veterinary","OpenSyllabus (OS)",0.64421052631579,0.883505813047554
+2010,"Agriculture Forestry Fisheries and Veterinary","NCES",0.826224328593997,0.883505813047554
+2010,"Arts and Humanities","OpenSyllabus (OS)",0.77473225630786,0.579518862376517
+2010,"Arts and Humanities","NCES",1.04024640657084,0.579518862376517
+2010,"Business Administration and Law","OpenSyllabus (OS)",0.508943668238854,0.707772182004347
+2010,"Business Administration and Law","NCES",0.675675675675676,0.707772182004347
+2010,"Education","OpenSyllabus (OS)",2.0147351652728,0.772965478866902
+2010,"Education","NCES",2.18181818181818,0.772965478866902
+2010,"Engineering Manufacturing and Construction","OpenSyllabus (OS)",0.291744840525328,0.25005117147192
+2010,"Engineering Manufacturing and Construction","NCES",0.299536798764797,0.25005117147192
+2010,"Health and Welfare","OpenSyllabus (OS)",2.00316455696203,0.138800579917928
+2010,"Health and Welfare","NCES",2.2463768115942,0.138800579917928
+2010,"Information and Communication Technologies","OpenSyllabus (OS)",0.5310686482661,0.291015830330019
+2010,"Information and Communication Technologies","NCES",0.269828926905132,0.291015830330019
+2010,"Natural Sciences Mathematics and Statistics","OpenSyllabus (OS)",0.534595265059591,0.905561594728126
+2010,"Natural Sciences Mathematics and Statistics","NCES",0.775956284153005,0.905561594728126
+2010,"Social Sciences Journalism and Information","OpenSyllabus (OS)",0.77059186189889,0.903010566227465
+2010,"Social Sciences Journalism and Information","NCES",1.34249408983452,0.903010566227465
+2011,"Agriculture Forestry Fisheries and Veterinary","OpenSyllabus (OS)",0.580431177446103,0.883505813047554
+2011,"Agriculture Forestry Fisheries and Veterinary","NCES",0.864506627393225,0.883505813047554
+2011,"Arts and Humanities","OpenSyllabus (OS)",0.806105241422033,0.579518862376517
+2011,"Arts and Humanities","NCES",1.03697875688434,0.579518862376517
+2011,"Business Administration and Law","OpenSyllabus (OS)",0.556827760606912,0.707772182004347
+2011,"Business Administration and Law","NCES",0.67550505050505,0.707772182004347
+2011,"Education","OpenSyllabus (OS)",2.01408028759736,0.772965478866902
+2011,"Education","NCES",2.25837988826816,0.772965478866902
+2011,"Engineering Manufacturing and Construction","OpenSyllabus (OS)",0.269855254877281,0.25005117147192
+2011,"Engineering Manufacturing and Construction","NCES",0.285485421339314,0.25005117147192
+2011,"Health and Welfare","OpenSyllabus (OS)",1.97834518422754,0.138800579917928
+2011,"Health and Welfare","NCES",2.08034188034188,0.138800579917928
+2011,"Information and Communication Technologies","OpenSyllabus (OS)",0.547887960243958,0.291015830330019
+2011,"Information and Communication Technologies","NCES",0.26905487804878,0.291015830330019
+2011,"Natural Sciences Mathematics and Statistics","OpenSyllabus (OS)",0.560853518856319,0.905561594728126
+2011,"Natural Sciences Mathematics and Statistics","NCES",0.75239945155393,0.905561594728126
+2011,"Social Sciences Journalism and Information","OpenSyllabus (OS)",0.78489263803681,0.903010566227465
+2011,"Social Sciences Journalism and Information","NCES",1.45938708717644,0.903010566227465
+2012,"Agriculture Forestry Fisheries and Veterinary","OpenSyllabus (OS)",0.51413881748072,0.883505813047554
+2012,"Agriculture Forestry Fisheries and Veterinary","NCES",0.832167832167832,0.883505813047554
+2012,"Arts and Humanities","OpenSyllabus (OS)",0.836549272235559,0.579518862376517
+2012,"Arts and Humanities","NCES",1.03171091445428,0.579518862376517
+2012,"Business Administration and Law","OpenSyllabus (OS)",0.567138128197412,0.707772182004347
+2012,"Business Administration and Law","NCES",0.673835125448029,0.707772182004347
+2012,"Education","OpenSyllabus (OS)",2.06938775510204,0.772965478866902
+2012,"Education","NCES",2.19866666666667,0.772965478866902
+2012,"Engineering Manufacturing and Construction","OpenSyllabus (OS)",0.249734325185972,0.25005117147192
+2012,"Engineering Manufacturing and Construction","NCES",0.287433358720487,0.25005117147192
+2012,"Health and Welfare","OpenSyllabus (OS)",1.78225298930145,0.138800579917928
+2012,"Health and Welfare","NCES",2.16290322580645,0.138800579917928
+2012,"Information and Communication Technologies","OpenSyllabus (OS)",0.559811431938715,0.291015830330019
+2012,"Information and Communication Technologies","NCES",0.263565891472868,0.291015830330019
+2012,"Natural Sciences Mathematics and Statistics","OpenSyllabus (OS)",0.549800939708045,0.905561594728126
+2012,"Natural Sciences Mathematics and Statistics","NCES",0.77378411771313,0.905561594728126
+2012,"Social Sciences Journalism and Information","OpenSyllabus (OS)",0.7876552169005,0.903010566227465
+2012,"Social Sciences Journalism and Information","NCES",1.39433856502242,0.903010566227465
+2013,"Agriculture Forestry Fisheries and Veterinary","OpenSyllabus (OS)",0.563508064516129,0.883505813047554
+2013,"Agriculture Forestry Fisheries and Veterinary","NCES",0.905479452054795,0.883505813047554
+2013,"Arts and Humanities","OpenSyllabus (OS)",0.865965989607936,0.579518862376517
+2013,"Arts and Humanities","NCES",1.01746258018532,0.579518862376517
+2013,"Business Administration and Law","OpenSyllabus (OS)",0.610881979695431,0.707772182004347
+2013,"Business Administration and Law","NCES",0.705170517051705,0.707772182004347
+2013,"Education","OpenSyllabus (OS)",1.87152425411001,0.772965478866902
+2013,"Education","NCES",2.14267515923567,0.772965478866902
+2013,"Engineering Manufacturing and Construction","OpenSyllabus (OS)",0.241870401139331,0.25005117147192
+2013,"Engineering Manufacturing and Construction","NCES",0.295421825511086,0.25005117147192
+2013,"Health and Welfare","OpenSyllabus (OS)",1.75536849338602,0.138800579917928
+2013,"Health and Welfare","NCES",1.99573863636364,0.138800579917928
+2013,"Information and Communication Technologies","OpenSyllabus (OS)",0.536407175907135,0.291015830330019
+2013,"Information and Communication Technologies","NCES",0.227030625832224,0.291015830330019
+2013,"Natural Sciences Mathematics and Statistics","OpenSyllabus (OS)",0.570584124395784,0.905561594728126
+2013,"Natural Sciences Mathematics and Statistics","NCES",0.776282404853833,0.905561594728126
+2013,"Social Sciences Journalism and Information","OpenSyllabus (OS)",0.794882885280809,0.903010566227465
+2013,"Social Sciences Journalism and Information","NCES",1.44920544835414,0.903010566227465
+2014,"Agriculture Forestry Fisheries and Veterinary","OpenSyllabus (OS)",0.601873536299766,0.883505813047554
+2014,"Agriculture Forestry Fisheries and Veterinary","NCES",0.917941585535466,0.883505813047554
+2014,"Arts and Humanities","OpenSyllabus (OS)",0.870628108454998,0.579518862376517
+2014,"Arts and Humanities","NCES",1,0.579518862376517
+2014,"Business Administration and Law","OpenSyllabus (OS)",0.620942830281596,0.707772182004347
+2014,"Business Administration and Law","NCES",0.735973597359736,0.707772182004347
+2014,"Education","OpenSyllabus (OS)",1.90738403281792,0.772965478866902
+2014,"Education","NCES",2.25544959128065,0.772965478866902
+2014,"Engineering Manufacturing and Construction","OpenSyllabus (OS)",0.254584536844226,0.25005117147192
+2014,"Engineering Manufacturing and Construction","NCES",0.295095257397649,0.25005117147192
+2014,"Health and Welfare","OpenSyllabus (OS)",1.88573456352023,0.138800579917928
+2014,"Health and Welfare","NCES",2.15417256011315,0.138800579917928
+2014,"Information and Communication Technologies","OpenSyllabus (OS)",0.497023021963482,0.291015830330019
+2014,"Information and Communication Technologies","NCES",0.253164556962025,0.291015830330019
+2014,"Natural Sciences Mathematics and Statistics","OpenSyllabus (OS)",0.588715834478546,0.905561594728126
+2014,"Natural Sciences Mathematics and Statistics","NCES",0.767469109501491,0.905561594728126
+2014,"Social Sciences Journalism and Information","OpenSyllabus (OS)",0.831378592015524,0.903010566227465
+2014,"Social Sciences Journalism and Information","NCES",1.48223350253807,0.903010566227465
+2015,"Agriculture Forestry Fisheries and Veterinary","OpenSyllabus (OS)",0.569527611443779,0.883505813047554
+2015,"Agriculture Forestry Fisheries and Veterinary","NCES",0.945169712793734,0.883505813047554
+2015,"Arts and Humanities","OpenSyllabus (OS)",0.859602986087547,0.579518862376517
+2015,"Arts and Humanities","NCES",1.02605504587156,0.579518862376517
+2015,"Business Administration and Law","OpenSyllabus (OS)",0.635981225646475,0.707772182004347
+2015,"Business Administration and Law","NCES",0.693790149892934,0.707772182004347
+2015,"Education","OpenSyllabus (OS)",1.97294804795573,0.772965478866902
+2015,"Education","NCES",2.17570093457944,0.772965478866902
+2015,"Engineering Manufacturing and Construction","OpenSyllabus (OS)",0.233893557422969,0.25005117147192
+2015,"Engineering Manufacturing and Construction","NCES",0.303114278173661,0.25005117147192
+2015,"Health and Welfare","OpenSyllabus (OS)",2.06669037880135,0.138800579917928
+2015,"Health and Welfare","NCES",2.18507890961263,0.138800579917928
+2015,"Information and Communication Technologies","OpenSyllabus (OS)",0.473848352933533,0.291015830330019
+2015,"Information and Communication Technologies","NCES",0.266919671094244,0.291015830330019
+2015,"Natural Sciences Mathematics and Statistics","OpenSyllabus (OS)",0.587653253293992,0.905561594728126
+2015,"Natural Sciences Mathematics and Statistics","NCES",0.770699270699271,0.905561594728126
+2015,"Social Sciences Journalism and Information","OpenSyllabus (OS)",0.832557467110019,0.903010566227465
+2015,"Social Sciences Journalism and Information","NCES",1.40948616600791,0.903010566227465
+2016,"Agriculture Forestry Fisheries and Veterinary","OpenSyllabus (OS)",0.596774193548387,0.883505813047554
+2016,"Agriculture Forestry Fisheries and Veterinary","NCES",0.838917525773196,0.883505813047554
+2016,"Arts and Humanities","OpenSyllabus (OS)",0.864638706417382,0.579518862376517
+2016,"Arts and Humanities","NCES",1.07869481765835,0.579518862376517
+2016,"Business Administration and Law","OpenSyllabus (OS)",0.646596532080336,0.707772182004347
+2016,"Business Administration and Law","NCES",0.616952789699571,0.707772182004347
+2016,"Education","OpenSyllabus (OS)",1.83466701084151,0.772965478866902
+2016,"Education","NCES",2.33074433656958,0.772965478866902
+2016,"Engineering Manufacturing and Construction","OpenSyllabus (OS)",0.24238592633315,0.25005117147192
+2016,"Engineering Manufacturing and Construction","NCES",0.301224714462639,0.25005117147192
+2016,"Health and Welfare","OpenSyllabus (OS)",2.04849705608925,0.138800579917928
+2016,"Health and Welfare","NCES",2.22063037249284,0.138800579917928
+2016,"Information and Communication Technologies","OpenSyllabus (OS)",0.43089232272644,0.291015830330019
+2016,"Information and Communication Technologies","NCES",0.252707581227437,0.291015830330019
+2016,"Natural Sciences Mathematics and Statistics","OpenSyllabus (OS)",0.598938111053936,0.905561594728126
+2016,"Natural Sciences Mathematics and Statistics","NCES",0.737795517347252,0.905561594728126
+2016,"Social Sciences Journalism and Information","OpenSyllabus (OS)",0.87151948017077,0.903010566227465
+2016,"Social Sciences Journalism and Information","NCES",1.41112582781457,0.903010566227465
+2017,"Agriculture Forestry Fisheries and Veterinary","OpenSyllabus (OS)",0.669761273209549,0.883505813047554
+2017,"Agriculture Forestry Fisheries and Veterinary","NCES",0.960559796437659,0.883505813047554
+2017,"Arts and Humanities","OpenSyllabus (OS)",0.862667675332583,0.579518862376517
+2017,"Arts and Humanities","NCES",1.03120124804992,0.579518862376517
+2017,"Business Administration and Law","OpenSyllabus (OS)",0.67377462984591,0.707772182004347
+2017,"Business Administration and Law","NCES",0.736958934517203,0.707772182004347
+2017,"Education","OpenSyllabus (OS)",2.27245718280322,0.772965478866902
+2017,"Education","NCES",2.14406779661017,0.772965478866902
+2017,"Engineering Manufacturing and Construction","OpenSyllabus (OS)",0.289294350406683,0.25005117147192
+2017,"Engineering Manufacturing and Construction","NCES",0.311669128508124,0.25005117147192
+2017,"Health and Welfare","OpenSyllabus (OS)",2.03080135734795,0.138800579917928
+2017,"Health and Welfare","NCES",2.10292249047014,0.138800579917928
+2017,"Information and Communication Technologies","OpenSyllabus (OS)",0.419337578254588,0.291015830330019
+2017,"Information and Communication Technologies","NCES",0.275862068965517,0.291015830330019
+2017,"Natural Sciences Mathematics and Statistics","OpenSyllabus (OS)",0.60609162506006,0.905561594728126
+2017,"Natural Sciences Mathematics and Statistics","NCES",0.730038820690379,0.905561594728126
+2017,"Social Sciences Journalism and Information","OpenSyllabus (OS)",0.888447826856464,0.903010566227465
+2017,"Social Sciences Journalism and Information","NCES",1.42260638297872,0.903010566227465
+2018,"Agriculture Forestry Fisheries and Veterinary","OpenSyllabus (OS)",0.740839440373085,0.883505813047554
+2018,"Agriculture Forestry Fisheries and Veterinary","NCES",0.942857142857143,0.883505813047554
+2018,"Arts and Humanities","OpenSyllabus (OS)",0.847202754849539,0.579518862376517
+2018,"Arts and Humanities","NCES",1.00312012480499,0.579518862376517
+2018,"Business Administration and Law","OpenSyllabus (OS)",0.673434000433495,0.707772182004347
+2018,"Business Administration and Law","NCES",0.703360370799537,0.707772182004347
+2018,"Education","OpenSyllabus (OS)",2.16041527126591,0.772965478866902
+2018,"Education","NCES",2.22572002679169,0.772965478866902
+2018,"Engineering Manufacturing and Construction","OpenSyllabus (OS)",0.3102687641493,0.25005117147192
+2018,"Engineering Manufacturing and Construction","NCES",0.317769130998703,0.25005117147192
+2018,"Health and Welfare","OpenSyllabus (OS)",2.19784511784512,0.138800579917928
+2018,"Health and Welfare","NCES",2.09511889862328,0.138800579917928
+2018,"Information and Communication Technologies","OpenSyllabus (OS)",0.430187509685418,0.291015830330019
+2018,"Information and Communication Technologies","NCES",0.277316293929712,0.291015830330019
+2018,"Natural Sciences Mathematics and Statistics","OpenSyllabus (OS)",0.620934579439252,0.905561594728126
+2018,"Natural Sciences Mathematics and Statistics","NCES",0.754328449953898,0.905561594728126
+2018,"Social Sciences Journalism and Information","OpenSyllabus (OS)",0.897140762463343,0.903010566227465
+2018,"Social Sciences Journalism and Information","NCES",1.44166208035223,0.903010566227465
+2019,"Agriculture Forestry Fisheries and Veterinary","OpenSyllabus (OS)",0.677376171352075,0.883505813047554
+2019,"Agriculture Forestry Fisheries and Veterinary","NCES",0.984516129032258,0.883505813047554
+2019,"Arts and Humanities","OpenSyllabus (OS)",0.864085264495942,0.579518862376517
+2019,"Arts and Humanities","NCES",1.03753026634383,0.579518862376517
+2019,"Business Administration and Law","OpenSyllabus (OS)",0.686916659783596,0.707772182004347
+2019,"Business Administration and Law","NCES",0.75632183908046,0.707772182004347
+2019,"Education","OpenSyllabus (OS)",2.06675062972292,0.772965478866902
+2019,"Education","NCES",2.26145172656801,0.772965478866902
+2019,"Engineering Manufacturing and Construction","OpenSyllabus (OS)",0.320697252462416,0.25005117147192
+2019,"Engineering Manufacturing and Construction","NCES",0.314942528735632,0.25005117147192
+2019,"Health and Welfare","OpenSyllabus (OS)",2.22996784565916,0.138800579917928
+2019,"Health and Welfare","NCES",2.01787842669845,0.138800579917928
+2019,"Information and Communication Technologies","OpenSyllabus (OS)",0.448079140620259,0.291015830330019
+2019,"Information and Communication Technologies","NCES",0.296902396259497,0.291015830330019
+2019,"Natural Sciences Mathematics and Statistics","OpenSyllabus (OS)",0.658254225515166,0.905561594728126
+2019,"Natural Sciences Mathematics and Statistics","NCES",0.729559118236473,0.905561594728126
+2019,"Social Sciences Journalism and Information","OpenSyllabus (OS)",0.876856368563686,0.903010566227465
+2019,"Social Sciences Journalism and Information","NCES",1.46672122204037,0.903010566227465

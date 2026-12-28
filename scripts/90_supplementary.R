@@ -79,6 +79,12 @@ trends_data <- ds |>
         solo_courses = sum(nchar(as.character(team)) == 1)
     )
 
+write.csv(
+    trends_data,
+    file.path(out_dir, "data_fig_trends.csv"),
+    row.names = FALSE
+)
+
 p1 <- trends_data |>
     ggplot(aes(year, institutions)) +
     geom_col() +

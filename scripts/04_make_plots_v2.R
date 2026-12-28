@@ -241,11 +241,13 @@ p_main <- avg_coeffs |>
   )
 
 
+p_main <- tag_strips(p_main)
+
 ggsave(
   file.path(out_dir, "main_forest_plot.pdf"),
   p_main,
   device = cairo_pdf,
-  width = 7.2,
+  width = 7.8,
   height = 1.5,
   units = "in"
 )

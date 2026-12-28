@@ -118,7 +118,7 @@ hetero_panel <- function(df, highlight) {
             group = factor(group, levels = c("All", highlight)),
             term  = factor(term, levels = names(term_labels))
         )
-    ggplot(
+    p <- ggplot(
         df,
         aes(x = as.numeric(year), y = estimate, fill = group, shape = group, color = group)
     ) +
@@ -136,6 +136,22 @@ hetero_panel <- function(df, highlight) {
         labs(x = "Academic year", y = NULL, color = NULL, fill = NULL, shape = NULL) +
         guides(linetype = "none") +
         theme(legend.position = "bottom")
+
+    # Panel letters (one per outcome row), above the upper-left corner of
+    # the first column of panels.
+    lay <- ggplot2::ggplot_build(p)$layout$layout
+    first <- lay[lay$COL == 1, ]
+    tags <- first[, c("outcome", "term")]
+    tags$label <- LETTERS[first$ROW]
+    p +
+        geom_text(
+            data = tags, aes(label = label),
+            x = -Inf, y = Inf, hjust = 0, vjust = -0.6,
+            fontface = "bold", size = 4.2, color = "black",
+            inherit.aes = FALSE
+        ) +
+        coord_cartesian(clip = "off") +
+        theme(plot.margin = margin(t = 14, r = 5.5, b = 5.5, l = 5.5))
 }
 
 # STEM vs full sample --------------------------------------------------

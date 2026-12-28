@@ -99,6 +99,12 @@ ds_long <- ds |>
 # ---------------------------------------------
 say("Analysis of syllabi by year, team and team size")
 
+write.csv(
+    dplyr::ungroup(ds_annual),
+    file.path(out_dir, "data_fig_annual_trends.csv"),
+    row.names = FALSE
+)
+
 p1 <- ds_annual |>
     ggplot(aes(year, p, color = sex, shape = sex)) + 
     facet_grid(~ team_size, labeller = labeller(team_size = \(x) paste(x, "instructor(s)"))) +
@@ -113,11 +119,15 @@ p1 <- ds_annual |>
     )
 
 
+p1 <- tag_strips(p1)
+
 for (ext in formats) {
     out <- file.path(out_dir, paste0("01_annual_trends.", ext))
 
     ggsave(
         out,
+        plot = p1,
+        device = if (ext == "pdf") cairo_pdf else NULL,
         width = 4.2,
         height = 2.5,
         units = "in"
@@ -132,13 +142,22 @@ for (ext in formats) {
 say("Compare simulated vs observed")
 
 
-p2 <- ds_long |>
+ds_obs_vs_sim <- ds_long |>
     count(formation, sex, year, team_size) |>
     group_by(year, team_size) |> 
     mutate(
         N = sum(n),
         p = n / N
     ) |>
+    ungroup()
+
+write.csv(
+    ds_obs_vs_sim,
+    file.path(out_dir, "data_fig_obs_vs_simul.csv"),
+    row.names = FALSE
+)
+
+p2 <- ds_obs_vs_sim |>
     ggplot(aes(year, p, color = formation, shape = formation)) +
     facet_wrap(
         sex ~ ., 
@@ -155,8 +174,11 @@ p2 <- ds_long |>
         y = "Courses within team size (%)"
     )
 
+p2 <- tag_strips(p2)
+
 out <- ggsave(
     file.path(out_dir, "02_obs_vs_simul.pdf"),
+    plot = p2,
     device = cairo_pdf,
     width = 7,
     height = 3.8,
@@ -185,6 +207,12 @@ ds_filtered <- ds_long |>
 
 say("Filtered long-data mixed-teams: {nrow(ds_filtered)} rows.")
 
+write.csv(
+    dplyr::ungroup(ds_filtered),
+    file.path(out_dir, "data_fig_by_field.csv"),
+    row.names = FALSE
+)
+
 
 p_base <- ds_filtered |>
     ggplot(aes(p, reorder(field, p * (formation == "Observed") ), xmin = conf.low, xmax = conf.high, color = formation, shape = formation)) + 
@@ -207,11 +235,13 @@ regex <- "Arts|Business|Engineer|Educ|Agr"
 p_left <- p_base + filter(ds_filtered, grepl(regex, isced))
 p_right <- p_base + filter(ds_filtered, !grepl(regex, isced))
 p_combined <- (p_left + p_right) +
-    plot_layout(guides = "collect", axis_titles = "collect")
+    plot_layout(guides = "collect", axis_titles = "collect") +
+    plot_annotation(tag_levels = "A")
 
 
 out <- ggsave(
     file.path(out_dir, "03_by_field.pdf"),
+    plot = p_combined,
     device = cairo_pdf,
     width = 7.5,
     height = 9,
@@ -238,6 +268,12 @@ ds_filtered <- ds_long |>
     ) |>
     filter(mixed)
 
+write.csv(
+    dplyr::ungroup(ds_filtered),
+    file.path(out_dir, "data_fig_by_region.csv"),
+    row.names = FALSE
+)
+
 p3 <- ds_filtered |>
     ggplot(aes(year, p, ymin = conf.low, ymax = conf.high, color = formation, shape = formation)) + 
     facet_wrap( ~ region, scales = "free") + 
@@ -252,8 +288,11 @@ p3 <- ds_filtered |>
 
 out <- file.path(out_dir, "04_by_country.pdf")
 
+p3 <- tag_strips(p3)
+
 ggsave(
     out,
+    plot = p3,
     device = cairo_pdf,
     width = 7.5,
     height = 5,

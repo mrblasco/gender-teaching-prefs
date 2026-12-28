@@ -1,0 +1,54 @@
+---
+title: |
+  Supplementary Material for\
+  Gender in Teaching:
+  Insights from Five Million Syllabi on Collaboration, Interdisciplinarity, and Reading Selections
+
+author:
+- id: Andrea Blasco
+  institute:
+  - jrc
+  name: Andrea Blasco
+
+- id: Elisa Orlandi
+  institute:
+  - jrc
+  - dulbea
+  name: Elisa Orlandi
+
+institute:
+- id: jrc
+  name: Joint Research Centre, European Commission, Brussels, Belgium
+- id: dulbea
+  name: DULBEA, Université libre de Bruxelles, Brussels, Belgium
+
+always_allow_html: true
+fontsize: 12pt
+linestretch: 1.2
+colorlinks: true
+link-citations: true
+bibliography: [refs.bib]
+csl: [assets/pnas.csl]
+geometry: margin=1in
+lang: en-UK
+mainfont: Times New Roman
+---
+
+```{r setup, include = FALSE}
+knitr::opts_chunk$set(
+    echo = FALSE,
+    message = FALSE,
+    warning = FALSE,
+    error = TRUE
+)
+```
+
+```{r supporting, child = "sections/50-supporting.Rmd"}
+```
+
+\clearpage
+
+# References {-}
+
+::: {#refs}
+:::

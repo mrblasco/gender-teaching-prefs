@@ -65,3 +65,32 @@ scale_color_discrete <- function(...) {
 scale_fill_discrete <- function(...) {
     ggplot2::scale_fill_manual(values = my_colors, ...)
 }
+
+
+# ----------------------------------------------------------------------
+# Panel letters (journal requirement: A, B, C ... in the upper-left
+# corner of every panel of a multi-panel figure).
+# ----------------------------------------------------------------------
+
+# Prefix each facet strip with its panel letter and left-align the strip
+# text, so the letter sits at the upper-left corner of the panel. Works
+# for facet_wrap()/facet_grid() with a single faceting variable.
+tag_strips <- function(p, sep = "  ") {
+    lay <- ggplot2::ggplot_build(p)$layout$layout
+    vars <- setdiff(names(lay), c("PANEL", "ROW", "COL", "SCALE_X", "SCALE_Y", "COORD"))
+    stopifnot(length(vars) == 1)
+    var <- vars[[1]]
+    letters_by_value <- stats::setNames(
+        LETTERS[seq_len(nrow(lay))], as.character(lay[[var]])
+    )
+    orig <- p$facet$params$labeller
+    p$facet$params$labeller <- function(labels) {
+        out <- orig(labels)
+        key <- as.character(labels[[1]])
+        out[[1]] <- paste0(letters_by_value[key], sep, out[[1]])
+        out
+    }
+    p + ggplot2::theme(
+        strip.text = ggplot2::element_text(hjust = 0, face = "bold")
+    )
+}

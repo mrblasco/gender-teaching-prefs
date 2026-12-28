@@ -1,0 +1,11 @@
+"outcome","depvar","term","cor_gap_share","slope_per_pp"
+"Age of readings (recency)","age_readings","teamf",0.615202152997611,0.0787957574133699
+"Age of readings (recency)","age_readings","teamfm",0.417034590895474,0.108600794894657
+"Conventionality","conventional","teamf",0.0510299064378176,0.00520101130076347
+"Conventionality","conventional","teamfm",-0.0925680839216962,-0.0173944813321086
+"Female-authored ratio","female_ratio","teamf",-0.759976146139336,-0.00204935491275994
+"Female-authored ratio","female_ratio","teamfm",-0.0123037676040531,-2.21822902095494e-05
+"Interdisciplinarity","interdisc","teamf",-0.160862900301391,-0.0173664239525482
+"Interdisciplinarity","interdisc","teamfm",-0.39771795989508,-0.0699592197126727
+"Scientific novelty (atypicality)","atypical","teamf",-0.342559015514178,-0.122862453843469
+"Scientific novelty (atypicality)","atypical","teamfm",-0.0248481585639363,-0.0106468422909982

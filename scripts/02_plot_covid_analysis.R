@@ -52,7 +52,7 @@ team_labels <- c(
 
 type_labels <- c(
     actual = "Observed",
-    med = "Simulated (gener-neutral)"
+    med = "Simulated (gender-neutral)"
 )
 
 
@@ -354,6 +354,7 @@ p_sim <- plot_data %>%
     geom_text_repel(
         size = 3,
         direction = "y",
+        show.legend = FALSE,
         aes(label = ifelse(year == 2022, sprintf("%2.0f%%", 100 * percent), ""))
     ) +
     labs(
@@ -361,9 +362,7 @@ p_sim <- plot_data %>%
         y = "Syllabi per year",
         linetype = "Type",
         shape = "Type",
-        color = "Type",
-        title = "Trend Over Time",
-        subtitle = paste0("COVID period highlighted (", covid_start, "-", covid_end, ")")
+        color = "Type"
     ) +
     theme(
         panel.grid.minor = element_blank(),
@@ -373,8 +372,11 @@ p_sim <- plot_data %>%
         plot.title = element_text(face = "bold")
     )
 
+p_sim <- tag_strips(p_sim)
+
 out <- ggsave(
     file.path(out_dir, "01_covid_sims.pdf"),
+    plot = p_sim,
     device = cairo_pdf,
     width = 7,
     height = 3.4,

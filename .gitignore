@@ -19,3 +19,8 @@ output/
 */build
 */*output
 notebooks/*.html
+
+# Public replication package and journal figure files (exceptions to the rules above)
+!replication/data/
+!manuscript/figures/*.pdf
+manuscript/figures/*.png

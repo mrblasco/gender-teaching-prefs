@@ -1,17 +1,17 @@
 \newpage
 \appendix
-\renewcommand{\thefigure}{SI-\arabic{figure}}
-\renewcommand{\thesection}{SI}
-\renewcommand{\thesubsection}{SI-\arabic{subsection}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thesection}{S}
+\renewcommand{\thesubsection}{S\arabic{subsection}}
 
 <!-- Set counters -->
 \setcounter{figure}{0}
 \setcounter{table}{0}
 \setcounter{section}{0}
 \setcounter{subsection}{0}
-\renewcommand{\thetable}{SI-\arabic{table}}
+\renewcommand{\thetable}{S\arabic{table}}
 
-# Supporting Information
+# Supplementary Material
 
 ## Data
 
@@ -47,7 +47,7 @@ We employed a simlar methodology to that developed by @uzzi2013atypical for the 
 
 ## Addtional Figures and Tables 
 
-In this section, we present additional descriptive statistics for the number of syllabi in each country  \@ref(tab:SI-country), the distribution of syllabi per field \@ref(tab:SI-fields), academic year \@ref(tab:SI-years), teaching teams \@ref(tab:SI-composition), and course levels Table \@ref(tab:SI-course-level). We also illustrate the evolution of institutions in our sample, the number of syllabi per institution, and the fraction of solo courses between 2000 and 2019 (Figure \@ref(fig:SI-trends)).
+In this section, we present additional descriptive statistics for the number of syllabi in each country  \@ref(tab:SI-country), the distribution of syllabi per field \@ref(tab:SI-fields), academic year \@ref(tab:SI-years), teaching teams \@ref(tab:SI-composition), and course levels \@ref(tab:SI-course-level). We also illustrate the evolution of institutions in our sample, the number of syllabi per institution, and the fraction of solo courses between 2000 and 2019 (Figure \@ref(fig:SI-trends)).
 
 <!-- The tables below are produced by scripts/90_supplementary.R, which
      writes the underlying CSVs to output/90_supplementary/. We read the
