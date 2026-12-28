@@ -21,6 +21,7 @@ $(SUPP): supplement.Rmd sections/50-supporting.Rmd refs.bib _output.yml
 	@Rscript -e 'rmarkdown::render("supplement.Rmd", $(OPTS))'
 	@# rmarkdown deletes the .aux; recompile once to keep it (read by R/si_refs.R)
 	@xelatex -interaction=nonstopmode -halt-on-error -output-directory=$(OUTDIR) $(OUTDIR)/supplement.tex > /dev/null
+	@xelatex -interaction=nonstopmode -halt-on-error -output-directory=$(OUTDIR) $(OUTDIR)/supplement.tex > /dev/null
 	@echo "Done"
 
 $(PDF): $(INPUT) $(FILES) $(SUPP) R/si_refs.R
