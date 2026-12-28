@@ -89,7 +89,7 @@ The authors declare no competing interests.
 
 The raw syllabus data (microdata) were provided under license by Open Syllabus to the Joint Research Centre and cannot be shared publicly because of the contractual terms of that license. Access to the data can be requested directly from Open Syllabus (https://opensyllabus.org). All aggregate data underlying the tables, figures, and regression estimates reported in the paper and the Supplementary Material are available in the Zenodo repository at https://doi.org/10.5281/zenodo.25718291.
 
-All the scripts and code used in the analyses are available at [GitHub link or DOI]. This includes two repositories: one with the Python scripts used to compute the interdisciplinarity score [LINK or DOI] and another with the R scripts used to analyse the data and create the figures [LINK or DOI].
+All the code used in the analyses is available in two public repositories (MIT license): the Python code used to compute the interdisciplinarity score at https://github.com/mrblasco/interdisciplinary, and the R code used to analyse the data and create the figures at https://github.com/mrblasco/gender-teaching-prefs.
 
 # Figure Legends {-}
 
